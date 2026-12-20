@@ -19,6 +19,8 @@ include:
     env_file: .env
   - path: mqtt/docker-compose.yml
     env_file: .env
+  - path: pihole/docker-compose.yml
+    env_file: .env
   - path: plex/docker-compose.yml
     env_file: .env
   - path: prowlarr/docker-compose.yml
@@ -29,8 +31,8 @@ include:
     env_file: .env
   - path: syncthing/docker-compose.yml
     env_file: .env
-  - path: technitium/docker-compose.yml
-    env_file: .env
+  # - path: technitium/docker-compose.yml
+  #   env_file: .env
   - path: transmission/docker-compose.yml
     env_file: .env
   - path: zigbee2mqtt/docker-compose.yml
