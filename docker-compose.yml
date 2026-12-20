@@ -19,6 +19,8 @@ include:
     env_file: .env
   - path: mqtt/docker-compose.yml
     env_file: .env
+  - path: nebula-sync/docker-compose.yml
+    env_file: .env
   - path: pihole/docker-compose.yml
     env_file: .env
   - path: plex/docker-compose.yml
